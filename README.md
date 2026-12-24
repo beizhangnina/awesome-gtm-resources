@@ -102,6 +102,7 @@ Launchpad 的工作是帮创业者把产品推向市场。GTM 和 marketing 方�
 - [Chuwu-PR-OS](https://github.com/chuwu57/Chuwu-PR-OS) - 初五整理的中文公关方法体系：从传播理论、原则、框架到工作流，附 8 个 PR agent 技能（舆情、危机预案、新闻稿等）。
 - [coldoutboundskills](https://github.com/growthenginenowoslawski/coldoutboundskills) - 30 多个冷邮件 / outbound 的 Claude Code skills，覆盖 ICP、线索获取、文案、发信基础设施和 Clay 工作流。
 - [Harvey](https://github.com/ethanplusai/harvey) - 跑在 Claude Code / Codex 订阅上的自主销售 agent，找潜在客户、按每家公司的具体信号写冷邮件，发信前逐封人工批准。
+- [Autotouch AI MCP](https://github.com/Autotouch-AI/autotouch-mcp) - Autotouch AI 官方远程 MCP 服务器，支持在 Claude / ChatGPT 中执行 B2B 客户发现、深度调研、多渠道邮件与 LinkedIn 触达、并行外呼及 HubSpot/Attio 双向 CRM 同步（发送前逐条人工审核）。
 
 <a id="monitoring"></a>
 ## 热点与竞品监控（Trend & Competitor Monitoring）
